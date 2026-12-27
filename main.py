@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "You left me at the dentist on Tuesday, the noodle shop on Friday, "
-    "and a taxi last month, so I snapped outside your office and made "
-    "you carry me home under your coat like a guilty secret."
+    "At 8:17 I snapped in the downpour, flipped inside out onto "
+    "Mrs Delgado from 3A, and she is still pointing my bent rib at "
+    "your soaked shoes as the 8:22 bus leaves without us."
 )
 
 
