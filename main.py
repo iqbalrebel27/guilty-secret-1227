@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "At 8:17 I snapped in the downpour, flipped inside out onto "
-    "Mrs Delgado from 3A, and she is still pointing my bent rib at "
-    "your soaked shoes as the 8:22 bus leaves without us."
+    "Nine winters, one taped rib: I snapped in the downpour outside "
+    "the pharmacy so you'd replace me, but you carried me home, taped "
+    "me again, and told the cashier next morning I was \"basically new.\""
 )
 
 
